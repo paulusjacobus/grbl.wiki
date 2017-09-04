@@ -1,6 +1,7 @@
 _This wiki page is intended to provide example G-code programs to test and proof Grbl. Please feel free to contribute short programs with detailed descriptions of their movements and purpose. As a rule of thumb, keep these example programs short, easy to edit, and generic for testing on a variety of machines with travel and feedrate limits in mind._
 
 ## Tips
+- M4 starts the laser beam, M5 turns it off.
 - It's always good practice to insert a comment header at the beginning of your program to remind you of what your program does, if it's been proven to work, when you wrote it, what tool it's been written for, what size stock you'll need, and where the part origin (beginning point) is located. Most of the time, good CAM programs will automatically do this for you, but if yours doesn't, here's an example.
 
 ```    
