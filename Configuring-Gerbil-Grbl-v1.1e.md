@@ -16,7 +16,7 @@ Set the baud rate  to **115200** as 8-N-1 (8-bits, no parity, and 1-stop bit.)
 Once connected
  you should get the Grbl-prompt, which looks like this:
 ```
-Grbl 0.9i ['$' for help]
+Grbl 1.1e ['$' for help]
 ```
 Type $ and press enter to have Grbl print a help message. You should not see any local echo of the $ and enter. Grbl should respond with:
 ```
@@ -64,6 +64,7 @@ $24=100.000 (Homing locate feed rate, mm/min)
 $25=1000.000 (Homing search seek rate, mm/min)
 $26=250 (Homing switch debounce delay, milliseconds)
 $27=1.000 (Homing switch pull-off distance, millimeters)
+$28=0 (default laser pwm mode)
 $30=2000 (Maximum spindle speed, RPM)
 $31=0 (Minimum spindle speed, RPM)
 $32=1 (Laser-mode enable, boolean)
@@ -234,6 +235,14 @@ Mode 0 is the default mode and works best for the K40 CO2 laser (244 Hz)
 Mode 1 is a lower resolution and shows interesting dithering (61 Hz)
 Mode 2 is a higher resolution but lacks in gray shades (1.9 kHz)
 Mode 3 is the highest resolution (15 kHz) for other types of lasers (N48 Synray RF tubes)
+
+| PWM Laser mode | Value |
+|:-------------:|:----:|
+| 244 Hz | 0 |
+| 61 Hz | 1 |
+| 1.9 kHz | 2 |
+| 15 kHz | 3 |
+| Default | 0 |
 
 #### $100, $101 and $102 – [X,Y,Z] steps/mm
 
