@@ -1,4 +1,5 @@
 _This wiki is intended to provide various instructions on how to compile grbl. Once compiled, you should have a brand new .hex file to flash to your Arduino. Please feel free to contribute more up-to-date or alternative methods._
+This applies just to generic grbl programming. Programming the 328pb-au code requires specific libraries for the arduino ide to work. The support for the 328pb-au is very limited but on github you can find the libraries at watterott (user, search for 328pb or this user name). I personally uses the isp pins via a usbasp programmer to load the hex files.
 
 #Via the Arduino IDE (All Platforms):
 _Last updated: 2015-06-15 by chamnit. (Tested on OS X 10.10 with Arduino IDE v1.65)_
