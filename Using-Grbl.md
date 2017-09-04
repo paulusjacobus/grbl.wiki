@@ -20,6 +20,8 @@ When have started to feel comfortable with G-code/CNC and you're ready to run a 
 ## How to Stream G-Code Programs to Grbl
 
 ### [cncjs] (https://github.com/cncjs]
+![cncjs Screenshot](https://cloud.githubusercontent.com/assets/447801/24392019/aa2d725e-13c4-11e7-9538-fd5f746a2130.png)
+
 Cncjs is the easiest to work with program. There are desktop deployable binairies which makes installation very simple, just download and click open. The other option is to install nodejs which is complex but gives you the option to set the engraving file size which is handy when loading big a4 engravings.
 Current cncjs is set to max 10Mb.
 Connect via cncjs via list com port, select a comport and connect with 115200 baud rate. Hit unlock to clear the alarm which tells you that gerbil does not know its position. Home it via the homing button so it know =s where it is. Load a gcode file but set the 3d rendering to a list to preserve memory and speed up loading.
