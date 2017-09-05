@@ -234,7 +234,7 @@ Custom feature for the Gerbil Controller to select the PMW frequency.
 Mode 0 is the default mode and works best for the K40 CO2 laser (244 Hz)
 Mode 1 is a lower resolution and shows interesting dithering (61 Hz)
 Mode 2 is a higher resolution but lacks in gray shades (1.9 kHz)
-Mode 3 is the highest resolution (15 kHz) for other types of lasers (N48 Synray RF tubes)
+Mode 3 is the highest resolution (15 kHz) for other types of lasers (N48 Synrad RF tubes)
 
 | PWM Laser mode | Value |
 |:-------------:|:----:|
