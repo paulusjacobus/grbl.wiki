@@ -235,14 +235,18 @@ Mode 0 is the default mode and works best for the K40 CO2 laser (244 Hz)
 Mode 1 is a lower resolution and shows interesting dithering (61 Hz)
 Mode 2 is a higher resolution but lacks in gray shades (1.9 kHz)
 Mode 3 is the highest resolution (15 kHz) for other types of lasers (N48 Synrad RF tubes)
+Other modes are phase and frequency correct pwm and half the frequency of the fast pwm mode.
 
-| PWM Laser mode | Value |
-|:-------------:|:----:|
-| 244 Hz | 0 |
-| 61 Hz | 1 |
-| 1.9 kHz | 2 |
-| 15 kHz | 3 |
-| Default | 0 |
+| PWM Laser mode | Value | PWM |
+|:-------------:|:----:|:--------:|
+| 244 Hz | 0 | fast |
+| 61 Hz | 1 | fast |
+| 1.9 kHz | 2 | fast |
+| 15 kHz | 3 | fast |
+| Default | 0 | fast |
+| 122 Hz | 4 | phase freq |
+| 1 kHz | 5 | phase freq |
+| 7.5 kHz | 6 | phase freq |
 
 #### $100, $101 and $102 – [X,Y,Z] steps/mm
 
