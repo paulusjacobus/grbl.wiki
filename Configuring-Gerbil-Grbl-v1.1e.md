@@ -235,18 +235,18 @@ Mode 0 is the default mode and works best for the K40 CO2 laser (244 Hz)
 Mode 1 is a lower resolution and shows interesting dithering (61 Hz)
 Mode 2 is a higher resolution but lacks in gray shades (1.9 kHz)
 Mode 3 is the highest resolution (15 kHz) for other types of lasers (N48 Synrad RF tubes)
-Other modes are phase and frequency correct pwm and half the frequency of the fast pwm mode.
+Other modes are phase and frequency correct pwm and half the frequency of the fast pwm mode because of its dual slope pwm creation method. Fast pwm uses a single slope to create pwm. This introduces small errors in the pwm which are not noticeable in engraving or laser cutting.
 
-| PWM Laser freq | Value | PWM mode |
-|:-------------:|:----:|:--------:|
-| 244 Hz | 0 | fast pwm |
-| 61 Hz | 1 | fast pwm |
-| 1.9 kHz | 2 | fast pwm |
-| 15 kHz | 3 | fast pwm |
-| Default | 0 | fast pwm |
-| 122 Hz | 4 | phase-freq correct|
-| 1 kHz | 5 | phase-freq correct|
-| 7.5 kHz | 6 | phase-freq correct|
+| PWM Laser freq | Value | PWM mode | Remarks |
+|:-------------:|:----:|:--------:|:---------:|
+| 244 Hz | 0 | fast pwm | great engraving |
+| 61 Hz | 1 | fast pwm | dither effects|
+| 1.9 kHz | 2 | fast pwm | just b/w |
+| 15 kHz | 3 | fast pwm | just b/w |
+| Default | 0 | fast pwm | Default mode|
+| 122 Hz | 4 | phase-freq correct| great engraving |
+| 1 kHz | 5 | phase-freq correct| just b/w |
+| 7.5 kHz | 6 | phase-freq correct| just b/w |
 
 #### $100, $101 and $102 – [X,Y,Z] steps/mm
 
