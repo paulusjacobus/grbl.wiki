@@ -237,16 +237,16 @@ Mode 2 is a higher resolution but lacks in gray shades (1.9 kHz)
 Mode 3 is the highest resolution (15 kHz) for other types of lasers (N48 Synrad RF tubes)
 Other modes are phase and frequency correct pwm and half the frequency of the fast pwm mode.
 
-| PWM Laser mode | Value | PWM |
+| PWM Laser freq | Value | PWM mode |
 |:-------------:|:----:|:--------:|
-| 244 Hz | 0 | fast |
-| 61 Hz | 1 | fast |
-| 1.9 kHz | 2 | fast |
-| 15 kHz | 3 | fast |
-| Default | 0 | fast |
-| 122 Hz | 4 | phase freq |
-| 1 kHz | 5 | phase freq |
-| 7.5 kHz | 6 | phase freq |
+| 244 Hz | 0 | fast pwm |
+| 61 Hz | 1 | fast pwm |
+| 1.9 kHz | 2 | fast pwm |
+| 15 kHz | 3 | fast pwm |
+| Default | 0 | fast pwm |
+| 122 Hz | 4 | phase-freq correct|
+| 1 kHz | 5 | phase-freq correct|
+| 7.5 kHz | 6 | phase-freq correct|
 
 #### $100, $101 and $102 – [X,Y,Z] steps/mm
 
