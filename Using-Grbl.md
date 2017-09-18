@@ -4,10 +4,11 @@ _This wiki page is intended to provide various instructions on how to use Grbl. 
 
 ## How to Stream G-Code Programs to Grbl
 
-### [cncjs] (https://github.com/cncjs]
+### [cncjs] (https://github.com/cncjs/cncjs]
 ![cncjs Screenshot](https://cloud.githubusercontent.com/assets/447801/24392019/aa2d725e-13c4-11e7-9538-fd5f746a2130.png)
 
-Cncjs is the easiest to work with program. There are desktop deployable binairies which makes installation very simple, just download and click open. The other option is to install nodejs which is complex but gives you the option to set the engraving file size which is handy when loading big a4 engravings.
+Cncjs is the easiest to work with program. There are desktop deployable binairies which makes installation very simple, just download and click open. See https://github.com/cncjs/cncjs/releases
+The other option is to install nodejs which is complex but gives you the option to set the engraving file size which is handy when loading big a4 engravings.
 Current cncjs is set to max 10Mb but they might have increased it after writing this. Latest version is 1.9.9.
 Connect via cncjs via list com port, select a comport and connect with 115200 baud rate. Hit unlock to clear the alarm which tells you that gerbil does not know its position. Home it via the homing button so it knows where its laser head is. Load a gcode file but set the 3d rendering to a list to preserve memory and speed up loading.
 Type $$ in the command line interface (click in the black input field area to enable input and type $$) and hit the send button. Inspect the $ settings so you know everything is right. See the page with Gerbils default settings (configuring Gerbil 1.1.e). Click on the clog wheel within the jog controls called 'Axes' (x and y axis) and set the max speed for travel to a value between 1000 to 1500) for smooth jogging of the laser head. If necessarily you can set up an offset to position the head at the edge of the laser workable area by clicking on the 0.000 work coordinates which allows you to configure this. For example enter -1.000 for the x axis to move the x xero position 1 mm to the right.
