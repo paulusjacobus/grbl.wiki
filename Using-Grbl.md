@@ -4,7 +4,7 @@ _This wiki page is intended to provide various instructions on how to use Grbl. 
 
 ## How to Stream G-Code Programs to Grbl
 
-### [cncjs] (https://github.com/cncjs/cncjs]
+### [cncjs] (https://github.com/cncjs/cncjs)
 ![cncjs Screenshot](https://cloud.githubusercontent.com/assets/447801/24392019/aa2d725e-13c4-11e7-9538-fd5f746a2130.png)
 
 Cncjs is the easiest to work with program. There are desktop deployable binairies which makes installation very simple, just download and click open. See https://github.com/cncjs/cncjs/releases
