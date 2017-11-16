@@ -11,7 +11,7 @@ _NOTE: Before starting, make sure that any older installation of Grbl has been c
 
 _NOTE: There have been reports of upload failures on some older Arduino boards. Typically, re-flashing the Arduino boot loader fixes this problem. This can be performed by a separate Arduino quite easily, and there are numerous online resources to show you how._
 
-1. Download the Grbl source code (v0.9i).
+1. Download the Grbl source code (v1.1e).
  * Click the ```Download ZIP``` button on the lower right side of the home page. 
  * Once downloaded, unzip it and you'll have a folder called ```grbl-master``` or something similar. 
 2. Make sure you are using the most recent version of the Arduino IDE (last tested on v1.61).
@@ -134,7 +134,7 @@ make grbl.hex
 # For Ubuntu:
 _Last updated: 2014-01-20 by EliteEng._
 
-The following has been tested on Ubuntu 11.10 and an Arduino Uno.  It will compile grbl from source code and flash it to your Arduino.  It should in theory work with other flavours of debian too.
+The following has been tested on Ubuntu 11.10 and an Arduino Uno (so might be not working for the atmega328pb).  It will compile grbl from source code and flash it to your Arduino.  It should in theory work with other flavours of debian too.
 
 On a brand new ubuntu box, the install process goes like this:
 
