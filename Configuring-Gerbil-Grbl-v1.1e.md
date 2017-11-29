@@ -1,9 +1,9 @@
 #### _Quick-Links:_
-* [Getting Started](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.9#getting-started)
-* [Grbl Settings](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.9#grbl-settings)
-* [Grbl's Settings and What They Mean](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.9#grbls-xval-settings-and-what-they-mean)
-* [Grbl's Other `$` Commands](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.9#grbls-other--commands)
-* [Real-Time Commands](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.9#real-time-commands----and-ctrl-x)
+* [Getting Started](https://github.com/paulusjacobus/grbl/wiki/Configuring-Grbl-v0.9#getting-started)
+* [Grbl Settings](https://github.com/paulusjacobus/grbl/wiki/Configuring-Grbl-v0.9#grbl-settings)
+* [Grbl's Settings and What They Mean](https://github.com/paulusjacobus/grbl/wiki/Configuring-Grbl-v0.9#grbls-xval-settings-and-what-they-mean)
+* [Grbl's Other `$` Commands](https://github.com/paulusjacobus/grbl/wiki/Configuring-Grbl-v0.9#grbls-other--commands)
+* [Real-Time Commands](https://github.com/paulusjacobus/grbl/wiki/Configuring-Grbl-v0.9#real-time-commands----and-ctrl-x)
 
 ***
 
